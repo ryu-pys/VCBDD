@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "VCBDDを紹介・引用するときは、次の情報を使ってください。 / If you refer to or cite VCBDD, please use the following metadata."
+title: "Verified Coherence Behavior-Driven Development (VCBDD)"
+abstract: >-
+  VCBDD（整合性保証型振る舞い駆動開発）は、AIと共に開発する時代のためのソフトウェア開発方法論である。
+  実装の前に仕様を作り込むことをやめ、実行可能な振る舞いの集合と、それらが互いに・実装と・意図と矛盾していないこと（整合性）を真実の源泉に置く。
+  VCBDD is a software development methodology for the era of AI-assisted development.
+  Instead of writing an exhaustive specification before implementation, it treats the set of executable behaviors,
+  and their verified coherence with each other, with the implementation, and with human intent, as the source of truth.
+  Behaviors are discovered through implementation and exploration, and adjudicated by humans.
+authors:
+  - given-names: Ryuji
+    family-names: Chikamatsu
+    alias: ryu-pys
+version: 0.1.0
+date-released: 2026-12-18
+license: CC-BY-4.0
+repository-code: "https://github.com/ryu-pys/VCBDD"
+url: "https://github.com/ryu-pys/VCBDD"
+keywords:
+  - VCBDD
+  - behavior-driven development
+  - test-driven development
+  - property-based testing
+  - AI-assisted software development
+  - software development methodology
+preferred-citation:
+  type: generic
+  title: "Verified Coherence Behavior-Driven Development (VCBDD)"
+  authors:
+    - given-names: Ryuji
+      family-names: Chikamatsu
+      alias: ryu-pys
+  version: 0.1.0
+  year: 2026
+  url: "https://github.com/ryu-pys/VCBDD"
+  license: CC-BY-4.0
