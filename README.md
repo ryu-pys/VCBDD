@@ -1,5 +1,7 @@
 # Verified Coherence Behavior-Driven Development (VCBDD)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25377579.svg)](https://doi.org/10.5281/zenodo.25377579)
+
 ## 整合性保証型振る舞い駆動開発
 
 **仕様駆動開発（SDD）の次へ — BDD × TDD × プロパティベーステスト × AIによる敵対的レビュー**
@@ -277,7 +279,14 @@ VCBDDは、これらから仕様先行という前提だけを外し、整合性
 
 VCBDDを紹介・引用するときは、次の形式を使ってほしい。
 
-> 近松龍二（Ryuji Chikamatsu）. "Verified Coherence Behavior-Driven Development (VCBDD)：整合性保証型振る舞い駆動開発", v0.1.0, 2026. https://github.com/ryu-pys/VCBDD
+> 近松龍二（Ryuji Chikamatsu）. "Verified Coherence Behavior-Driven Development (VCBDD)：整合性保証型振る舞い駆動開発", 2026. https://doi.org/10.5281/zenodo.25377579
+
+VCBDDの各版は Zenodo に保存されており、DOI は2種類ある。
+
+| DOI | 指すもの | 使いどころ |
+|---|---|---|
+| [10.5281/zenodo.25377579](https://doi.org/10.5281/zenodo.25377579) | 全版（常に最新版） | 通常の引用・紹介 |
+| [10.5281/zenodo.25377580](https://doi.org/10.5281/zenodo.25377580) | v0.1.0（初版） | 特定の版の内容を指したいとき |
 
 GitHub のリポジトリページにある「Cite this repository」からも、同じ情報を取得できる（[CITATION.cff](CITATION.cff)）。
 

@@ -14,6 +14,14 @@ authors:
     alias: ryu-pys
 version: 0.1.0
 date-released: 2026-12-18
+doi: 10.5281/zenodo.25377579
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25377579
+    description: "全版をまとめたDOI（常に最新版を指す） / Concept DOI for all versions"
+  - type: doi
+    value: 10.5281/zenodo.25377580
+    description: "v0.1.0 のDOI / DOI for version 0.1.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/ryu-pys/VCBDD"
 url: "https://github.com/ryu-pys/VCBDD"
@@ -33,5 +41,6 @@ preferred-citation:
       alias: ryu-pys
   version: 0.1.0
   year: 2026
+  doi: 10.5281/zenodo.25377579
   url: "https://github.com/ryu-pys/VCBDD"
   license: CC-BY-4.0
